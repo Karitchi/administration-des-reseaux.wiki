@@ -1,5 +1,8 @@
 # Documentation
 
+- Groupe: 32
+- Contributeurs: Nicolas biermez (karitchi), YANDO FOTSO Noël Junior (Yanstart)
+
 ## Installation de Proxmox dans une machine virtuelle
 
 1. Se connecter à [hyp-03.lssystem.be](https://hyp-03.lssystem.be).
